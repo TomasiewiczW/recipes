@@ -1,0 +1,1 @@
+Przekładaniec szparagowy
